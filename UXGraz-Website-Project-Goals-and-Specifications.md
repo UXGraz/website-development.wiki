@@ -1,5 +1,3 @@
-# UXGraz Website Project Goals and Specifications
-
 Summer 2020
 ***
 
