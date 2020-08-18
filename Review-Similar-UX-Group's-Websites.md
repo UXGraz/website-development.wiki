@@ -30,7 +30,7 @@ Social Media:
 * Instagram
 * Meetup
 
-Pros: I liked things like the donate page, which was simply setup with Paypal. They have a list of special thanks (which is impressive and a pro, but they don't explain why they are giving these companies special thanks).
+Pros: It had simple solutions such as the donate page, which was a setup with Paypal. They also have a list of special thanks (which is impressive, but they don't explain why they are giving these companies special thanks).
 
 Cons: The main menu was inconsistent depending on what page you were on, probably because they made a one page theme into a multiple page site.  This created a jumpy flow.  Someone worked hard to create a lot of content that is now stale/out of date. Quite a few links were broken including 2 from the main menu.  Links within the pages were not clearly marked when you'd be leaving the site.
 
