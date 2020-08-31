@@ -4,7 +4,7 @@ Summer 2020
 ## OVERVIEW
 UXGraz is developing a website for the purposes of helping to build a community of people interested in UX in the Graz Austria area.
 ## GOALS
-1. Provide a "landing" location for anyone to join and help build the UXGraz community and its efforts.
+1. Provide a "landing" location for people to join and help build the UXGraz community and its efforts.
 1. Provide an online location where contributors can get information about how they might support the UX community in Graz.
 ## SPECIFICATIONS
 * The site is to be created and maintained by UXGraz community members.
@@ -12,7 +12,7 @@ UXGraz is developing a website for the purposes of helping to build a community 
 ## MILESTONES
 ### Site Tools
 * Tools decided upon include:
-* For the site itself:  GitHub Pages or Wordpress.org or other?
+* For the site itself:  GitHub Pages
 * For sharing images (clarification website images only):  GitHub
 * For sharing thoughts and needs for the site:  UXGraz Slack Workspace:: uxgraz-website channel
 ### Site Content
