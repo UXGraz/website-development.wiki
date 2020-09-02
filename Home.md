@@ -4,4 +4,6 @@ Welcome to the website-development wiki!
 
 [About Page Information](About-Page-information)
 
+[Capture Design Ideas](Capture-Design-Ideas)
+
 [Review Similar UX Group's Websites](Review-Similar-UX-Group's-Websites)
