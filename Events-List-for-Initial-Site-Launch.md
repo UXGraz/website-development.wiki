@@ -1,7 +1,8 @@
 * UXGraz Meetups - https://www.meetup.com/UXGrazCommunity/
 > Tuesday, September 15, 2020
+> UX Graz Community Meetup
 > Online
-> UX Graz Community Meetuphttps://www.meetup.com/UXGrazCommunity/events/272741741/
+https://www.meetup.com/UXGrazCommunity/events/272741741/
 
 > Thursday, September 24, 2020
 > UX/UI Books'n'Beer
