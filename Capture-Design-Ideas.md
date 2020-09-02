@@ -1,0 +1,1 @@
+* What about a sidebar where you could highlight things that are going on, or showcase an event that is coming up?
