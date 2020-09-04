@@ -2,6 +2,8 @@ Welcome to the website-development wiki! Following are pages created to capture 
 
 [Project Goals and Specifications](UXGraz-Website-Project-Goals-and-Specifications)
 
+[Accessibility Considerations] (Accessibility-Considerations)
+
 [About Page Information](About-Page-information)
 
 [Events List for Initial Site Launch](Events-List-for-Initial-Site-Launch)
